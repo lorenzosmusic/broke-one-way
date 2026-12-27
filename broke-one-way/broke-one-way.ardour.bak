@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Session version="7003" name="broke-one-way" sample-rate="44100" session-range-is-free="0" id-counter="51377" rg-counter="126" name-counter="1" event-counter="259355" vca-counter="1">
+<Session version="7003" name="broke-one-way" sample-rate="44100" session-range-is-free="0" id-counter="64845" rg-counter="139" name-counter="1" event-counter="268487" vca-counter="1">
   <ProgramVersion created-with="Ardour 6.9.0~ds0-1build1" modified-with="Ardour 8.4.0~ds1-2ubuntu8"/>
   <MIDIPorts>
     <Port name="Cue Control in" type="midi" direction="Input"/>
@@ -373,11 +373,13 @@
     <Region name="drums 5-5" muted="0" opaque="1" locked="0" video-locked="0" automatic="1" whole-file="1" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a0" length="a32933376000@a589017600" sync-position="a0" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="0" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="37040" type="audio" first-edit="nothing" source-0="36845" master-source-0="36845" channels="1"/>
     <Region name="drums 6-5" muted="0" opaque="1" locked="0" video-locked="0" automatic="1" whole-file="1" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a0" length="a32933376000@a589017600" sync-position="a0" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="0" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="37070" type="audio" first-edit="nothing" source-0="36875" master-source-0="36875" channels="1"/>
     <Region name="band 6-1.2" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a30334666472" length="a4417669560@a0" sync-position="a30334666472" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="0" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="49450" type="audio" first-edit="nothing" source-0="4850" master-source-0="4850" channels="1"/>
-    <Region name="band 6-1.54" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a30345557255" length="a4406778777@a4712180864" sync-position="a30334666472" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="23" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="49462" type="audio" first-edit="nothing" source-0="4850" master-source-0="4850" channels="1"/>
+    <Region name="band 6-1.54" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a30345557255" length="a4406778777@a4712180864" sync-position="a30345557255" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="23" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="49462" type="audio" first-edit="nothing" source-0="4850" master-source-0="4850" channels="1"/>
     <Region name="band 6-1.56" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a30640068559" length="a4112267473@a5052709559" sync-position="a30640068559" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="24" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="49665" type="audio" first-edit="nothing" source-0="4850" master-source-0="4850" channels="1"/>
     <Region name="band 6-1.57" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a30640068559" length="a2015561737@a5052709559" sync-position="a30640068559" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="24" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="49719" type="audio" first-edit="nothing" source-0="4850" master-source-0="4850" channels="1"/>
   </Regions>
-  <Selection/>
+  <Selection>
+    <StripableAutomationControl stripable="4752" control="0" order="0"/>
+  </Selection>
   <Locations>
     <Location id="260" name="session" start="b13440" end="b675834" flags="IsSessionRange" locked="0" timestamp="1731218266" cue="0"/>
     <Location id="4883" name="band tracking" start="b729600" end="b729600" flags="IsMark" locked="0" timestamp="1731559958" cue="0"/>
@@ -1215,8 +1217,8 @@ Synth accordion2</Comment>
           <Connection other="Master/audio_in 2"/>
         </Port>
       </IO>
-      <MuteMaster mute-point="PostFader,Listen,Main" muted="1"/>
-      <Controllable name="mute" id="4711" flags="Toggle,RealTime" value="1"/>
+      <MuteMaster mute-point="PostFader,Listen,Main" muted="0"/>
+      <Controllable name="mute" id="4711" flags="Toggle,RealTime" value="0"/>
       <Controllable name="phase" id="4713" flags="Toggle" value="0" phase-invert="0"/>
       <Automation>
         <AutomationList automation-id="solo" id="4708" interpolation-style="Discrete" time-domain="AudioTime" state="Off"/>
@@ -3807,6 +3809,392 @@ a409600 1
           </AutomationList>
         </InverseFadeOut>
       </Region>
+      <Region name="band 4-1.48" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a4141561600" length="a404953600@a14136542592" sync-position="a4141561600" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="28" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64223" type="audio" first-edit="nothing" source-0="4748" master-source-0="4748" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64229" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000001236106864
+a404953600 1.0000002000000001
+a404953600 1.0000002000000001
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64224" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64225" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64226" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64227" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 4-1.50" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a4546592000" length="a92044800@a14136542592" sync-position="a4546592000" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="30" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64313" type="audio" first-edit="nothing" source-0="4748" master-source-0="4748" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64319" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000002000000001
+a36819200 1.0000002000000001
+a92044800 1.0000003060623979
+a92044800 1.0000003060623979
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64314" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64315" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64316" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64317" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 4-1.47" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a4528108800" length="a570617600@a14541495635" sync-position="a4528108800" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="27" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64213" type="audio" first-edit="nothing" source-0="4748" master-source-0="4748" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64219" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000002000000001
+a18406400 1.0000002000000001
+a570617600 1.0000003060623979
+a570617600 1.0000003060623979
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64214" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64215" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64216" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64217" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 4-1.46" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a4141561600" length="a404953600@a15314587808" sync-position="a4141561600" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="26" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64203" type="audio" first-edit="nothing" source-0="4748" master-source-0="4748" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64209" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000001236106864
+a404953600 1.0000002000000001
+a404953600 1.0000002000000001
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64204" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64205" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64206" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64207" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 4-1.45" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a4528108800" length="a570611200@a15719540851" sync-position="a4528108800" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="25" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64193" type="audio" first-edit="nothing" source-0="4748" master-source-0="4748" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64199" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000002000000001
+a18406400 1.0000002000000001
+a570611200 1.0000003060623979
+a570611200 1.0000003060623979
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64194" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64195" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64196" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64197" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 4-1.44" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a5255180800" length="a119648000@a16483429546" sync-position="a5255180800" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="24" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64183" type="audio" first-edit="nothing" source-0="4748" master-source-0="4748" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64189" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000003060623979
+a82835200 1.0000003959495722
+a119648000 1.0000003959495722
+a119648000 1.0000003959495722
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64184" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64185" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64186" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64187" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 4-1.49" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a5687744000" length="a128857600@a16483429546" sync-position="a5687744000" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="29" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64263" type="audio" first-edit="nothing" source-0="4748" master-source-0="4748" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64269" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000004105009215
+a18406400 1.0000004105009215
+a128857600 1.0000004547402606
+a128857600 1.0000004547402606
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64264" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64265" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64266" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64267" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 4-1.43" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a5669337600" length="a404953600@a16897586067" sync-position="a5669337600" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="23" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64173" type="audio" first-edit="nothing" source-0="4748" master-source-0="4748" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64179" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000004105009215
+a404953600 1.0000002060623978
+a404953600 1.0000002060623978
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64174" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64175" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64176" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64177" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 4-1.42" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a6074291200" length="a699468800@a17339353023" sync-position="a6074291200" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="22" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64163" type="audio" first-edit="nothing" source-0="4748" master-source-0="4748" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64169" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000002060623978
+a699468800 1.0000003060623979
+a699468800 1.0000003060623979
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64164" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64165" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64166" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64167" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 4-1.41" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a6773760000" length="a736275200@a18075631283" sync-position="a6773760000" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="21" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64153" type="audio" first-edit="nothing" source-0="4748" master-source-0="4748" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64159" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000003060623979
+a515392000 1.0000002060623978
+a736275200 1.0000003917749121
+a736275200 1.0000003917749121
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64154" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64155" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64156" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64157" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
       <Region name="band 4-1.1" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a0" length="a45314764800@a55957145600" sync-position="a0" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="0" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="5028" type="audio" first-edit="nothing" source-0="4748" master-source-0="4748" channels="1">
         <Envelope default="yes"/>
         <FadeIn>
@@ -5487,6 +5875,545 @@ a409600 1
           </AutomationList>
         </InverseFadeOut>
       </Region>
+      <Region name="band 5-1.89" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a24674521600" length="a1279296000@a13989286940" sync-position="a24674521600" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="47" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64253" type="audio" first-edit="nothing" source-0="4799" master-source-0="4799" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64259" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000011585869024
+a1279296000 1.0000002000000001
+a1279296000 1.0000002000000001
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64254" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64255" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64256" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64257" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 5-1.93" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a25953817600" length="a662688000@a14136465896" sync-position="a25953817600" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="51" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64303" type="audio" first-edit="nothing" source-0="4799" master-source-0="4799" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64309" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000002000000001
+a662688000 1.0000002774986814
+a662688000 1.0000002774986814
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64304" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64305" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64306" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64307" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 5-1.92" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a26616505600" length="a257702400@a14799193026" sync-position="a26616505600" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="50" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64293" type="audio" first-edit="nothing" source-0="4799" master-source-0="4799" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64299" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000002774986814
+a257702400 1.000000357457739
+a257702400 1.000000357457739
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64294" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64295" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64296" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64297" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 5-1.95" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a26929420800" length="a791500800@a15020076504" sync-position="a26929420800" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="53" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64333" type="audio" first-edit="nothing" source-0="4799" master-source-0="4799" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64339" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000004480957005
+a18412800 1.0000004480957005
+a791500800 1.0000004101684603
+a791500800 1.0000004101684603
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64334" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64335" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64336" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64337" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 5-1.97" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a27665702400" length="a717868800@a15774761721" sync-position="a27665702400" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="55" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64353" type="audio" first-edit="nothing" source-0="4799" master-source-0="4799" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64359" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000004101684603
+a55219200 1.0000004101684603
+a717868800 1.0000003356926923
+a717868800 1.0000003356926923
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64354" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64355" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64356" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64357" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 5-1.99" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a28484812800" length="a82835200@a16345377372" sync-position="a28484812800" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="57" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64373" type="audio" first-edit="nothing" source-0="4799" master-source-0="4799" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64379" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000004831402365
+a82835200 1.000000506500339
+a82835200 1.000000506500339
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64374" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64375" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64376" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64377" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 5-1.98" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a28484812800" length="a82835200@a16483429546" sync-position="a28484812800" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="56" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64363" type="audio" first-edit="nothing" source-0="4799" master-source-0="4799" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64369" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000004831402365
+a82835200 1.000000506500339
+a82835200 1.000000506500339
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64364" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64365" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64366" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64367" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 5-1.100" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a28779328000" length="a119641600@a16483429546" sync-position="a28779328000" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="58" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64383" type="audio" first-edit="nothing" source-0="4799" master-source-0="4799" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64389" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000004279981101
+a119596800 1.0000001000000001
+a119641600 1.0000002000000001
+a119641600 1.0000002000000001
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64384" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64385" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64386" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64387" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 5-1.88" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a28567648000" length="a184070400@a16621481720" sync-position="a28567648000" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="46" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64243" type="audio" first-edit="nothing" source-0="4799" master-source-0="4799" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64249" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.000000506500339
+a184070400 1.0000003806327726
+a184070400 1.0000003806327726
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64244" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64245" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64246" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64247" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 5-1.91" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a28751718400" length="a147251200@a16750330415" sync-position="a28751718400" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="49" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64283" type="audio" first-edit="nothing" source-0="4799" master-source-0="4799" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64289" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000003806327726
+a147206400 1.0000001000000001
+a147251200 1.0000002000000001
+a147251200 1.0000002000000001
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64284" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64285" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64286" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64287" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 5-1.87" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a28898969600" length="a809907200@a16915993024" sync-position="a28898969600" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="45" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64233" type="audio" first-edit="nothing" source-0="4799" master-source-0="4799" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64239" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000002000000001
+a478585600 1.0000001000000001
+a809907200 1.0000002000000001
+a809907200 1.0000002000000001
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64234" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64235" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64236" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64237" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 5-1.90" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a29708876800" length="a625836800@a17670678240" sync-position="a29708876800" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="48" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64273" type="audio" first-edit="nothing" source-0="4799" master-source-0="4799" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64279" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000002000000001
+a460172800 1.0000001000000001
+a625836800 1.0000002000000001
+a625836800 1.0000002000000001
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64274" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64275" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64276" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64277" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 5-1.94" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a30334713600" length="a349728000@a18259700848" sync-position="a30334713600" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="52" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64323" type="audio" first-edit="nothing" source-0="4799" master-source-0="4799" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64329" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000002000000001
+a349728000 1.0000002366677121
+a349728000 1.0000002366677121
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64324" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64325" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64326" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64327" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
+      <Region name="band 5-1.96" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a30758067200" length="a294515200@a18554212152" sync-position="a30758067200" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="54" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="64343" type="audio" first-edit="nothing" source-0="4799" master-source-0="4799" channels="1">
+        <Envelope>
+          <AutomationList automation-id="envelope" id="64349" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+            <events>a0 1.000000286973503
+a128857600 1.0000001000000001
+a294515200 1.0000001000000001
+a294515200 1.0000001000000001
+</events>
+          </AutomationList>
+        </Envelope>
+        <FadeIn>
+          <AutomationList automation-id="fadein" id="64344" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </FadeIn>
+        <InverseFadeIn>
+          <AutomationList automation-id="fadein" id="64345" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </InverseFadeIn>
+        <FadeOut>
+          <AutomationList automation-id="fadeout" id="64346" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1
+a409600 1.0000000116860974e-07
+</events>
+          </AutomationList>
+        </FadeOut>
+        <InverseFadeOut>
+          <AutomationList automation-id="fadeout" id="64347" interpolation-style="Curved" time-domain="AudioTime" state="Off">
+            <events>a0 1.0000000116860974e-07
+a409600 1
+</events>
+          </AutomationList>
+        </InverseFadeOut>
+      </Region>
       <Region name="band 5-1.1" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a0" length="a45314764800@a55957145600" sync-position="a0" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="0" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="5057" type="audio" first-edit="nothing" source-0="4799" master-source-0="4799" channels="1">
         <Envelope default="yes"/>
         <FadeIn>
@@ -6439,7 +7366,6 @@ a409600 1
           <AutomationList automation-id="envelope" id="50000" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
             <events>a0 1.000000270509791
 a294508800 1.0000003638267059
-a294508800 1.0000003638267059
 </events>
           </AutomationList>
         </Envelope>
@@ -6538,8 +7464,6 @@ a409600 1
         <Envelope>
           <AutomationList automation-id="envelope" id="50138" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
             <events>a0 1.000000270509791
-a294508800 1.0000003638267059
-a294508800 1.0000003638267059
 a294508800 1.0000003638267059
 </events>
           </AutomationList>
@@ -6640,9 +7564,6 @@ a409600 1
           <AutomationList automation-id="envelope" id="50278" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
             <events>a0 1.000000270509791
 a294508800 1.0000003638267059
-a294508800 1.0000003638267059
-a294508800 1.0000003638267059
-a294508800 1.0000003638267059
 </events>
           </AutomationList>
         </Envelope>
@@ -6741,10 +7662,6 @@ a409600 1
         <Envelope>
           <AutomationList automation-id="envelope" id="50420" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
             <events>a0 1.000000270509791
-a294508800 1.0000003638267059
-a294508800 1.0000003638267059
-a294508800 1.0000003638267059
-a294508800 1.0000003638267059
 a294508800 1.0000003638267059
 </events>
           </AutomationList>
@@ -6845,11 +7762,6 @@ a409600 1
           <AutomationList automation-id="envelope" id="50564" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
             <events>a0 1.000000270509791
 a294508800 1.0000003638267059
-a294508800 1.0000003638267059
-a294508800 1.0000003638267059
-a294508800 1.0000003638267059
-a294508800 1.0000003638267059
-a294508800 1.0000003638267059
 </events>
           </AutomationList>
         </Envelope>
@@ -6948,12 +7860,6 @@ a409600 1
         <Envelope>
           <AutomationList automation-id="envelope" id="50710" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
             <events>a0 1.000000270509791
-a294508800 1.0000003638267059
-a294508800 1.0000003638267059
-a294508800 1.0000003638267059
-a294508800 1.0000003638267059
-a294508800 1.0000003638267059
-a294508800 1.0000003638267059
 a294508800 1.0000003638267059
 </events>
           </AutomationList>
@@ -7148,7 +8054,7 @@ a409600 1
           </AutomationList>
         </InverseFadeOut>
       </Region>
-      <Region name="band 6-1.58" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a32637223339" length="a2374497389@a11752841725" sync-position="a32655630296" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="24" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="49728" type="audio" first-edit="nothing" source-0="4850" master-source-0="4850" channels="1">
+      <Region name="band 6-1.58" muted="0" opaque="1" locked="0" video-locked="0" automatic="0" whole-file="0" import="0" external="0" sync-marked="0" left-of-split="0" right-of-split="0" hidden="0" position-locked="0" valid-transients="0" start="a32637223339" length="a2374497389@a11752841725" sync-position="a32637223339" ancestral-start="a0" ancestral-length="a0@a0" stretch="1" shift="1" layering-index="24" tags="" contents="0" rgroup="0" envelope-active="0" default-fade-in="0" default-fade-out="0" fade-in-active="1" fade-out-active="1" scale-amplitude="1" id="49728" type="audio" first-edit="nothing" source-0="4850" master-source-0="4850" channels="1">
         <Envelope>
           <AutomationList automation-id="envelope" id="49734" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
             <events>a0 1.0000003705100939
@@ -8671,11 +9577,11 @@ a409600 1
       </ExportFilename>
     </SelectionExportProfile>
     <UI>
-      <Window name="key-editor" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
+      <Window name="key-editor" visible="0" x-off="34" y-off="341" x-size="597" y-size="480"/>
       <Window name="session-options-editor" visible="0" x-off="0" y-off="262" x-size="849" y-size="462"/>
       <Window name="speaker-config" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="about" visible="0" x-off="0" y-off="0" x-size="424" y-size="611"/>
-      <Window name="add-routes" visible="0" x-off="-1" y-off="-1" x-size="707" y-size="503"/>
+      <Window name="add-routes" visible="0" x-off="-1" y-off="-1" x-size="688" y-size="503"/>
       <Window name="add-video" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="inspector" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="audio-midi-setup" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
@@ -8684,7 +9590,7 @@ a409600 1
       <Window name="bundle-manager" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="locations" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="big-clock" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
-      <Window name="big-transport" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
+      <Window name="big-transport" visible="0" x-off="243" y-off="264" x-size="276" y-size="46"/>
       <Window name="virtual-keyboard" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="library-downloader" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1"/>
       <Window name="audio-connection-manager" visible="0" x-off="128" y-off="31" x-size="819" y-size="864"/>
