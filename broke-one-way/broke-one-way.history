@@ -1,516 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <UndoHistory>
-  <UndoTransaction tv-sec="1774762426" tv-usec="628743" name="region drag">
-    <StatefulDiffCommand obj-id="49665" type-name="ARDOUR::AudioRegion">
-      <Changes>
-        <length from="a4112267473@a5043506081" to="a4112267473@a5052709559"/>
-      </Changes>
-    </StatefulDiffCommand>
-    <MementoCommand obj-id="49" type-name="SelectionMemento">
-      <SelectionMemento mouse-mode="MouseObject" zoom="20" left-frame="1089661" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="49665"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-      <SelectionMemento mouse-mode="MouseObject" zoom="20" left-frame="1089661" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="49665"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-    </MementoCommand>
-  </UndoTransaction>
-  <UndoTransaction tv-sec="1774762428" tv-usec="885938" name="split">
-    <StatefulDiffCommand obj-id="4848" type-name="ARDOUR::AudioPlaylist">
-      <Changes>
-        <Regions>
-          <Add id="49719"/>
-          <Add id="49728"/>
-          <Remove id="49665"/>
-        </Regions>
-      </Changes>
-    </StatefulDiffCommand>
-    <MementoCommand obj-id="49" type-name="SelectionMemento">
-      <SelectionMemento mouse-mode="MouseObject" zoom="20" left-frame="1089661" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="49665"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-      <SelectionMemento mouse-mode="MouseObject" zoom="20" left-frame="1089661" y-origin="1122">
-        <Selection/>
-      </SelectionMemento>
-    </MementoCommand>
-  </UndoTransaction>
-  <UndoTransaction tv-sec="1774762430" tv-usec="827984" name="delete objects">
-    <StatefulDiffCommand obj-id="49728" type-name="ARDOUR::AudioRegion">
-      <Changes>
-        <layering-index from="25" to="24"/>
-      </Changes>
-    </StatefulDiffCommand>
-    <StatefulDiffCommand obj-id="4848" type-name="ARDOUR::AudioPlaylist">
-      <Changes>
-        <Regions>
-          <Remove id="49719"/>
-        </Regions>
-      </Changes>
-    </StatefulDiffCommand>
-    <MementoCommand obj-id="49" type-name="SelectionMemento">
-      <SelectionMemento mouse-mode="MouseObject" zoom="20" left-frame="1089661" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="49719"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-      <SelectionMemento mouse-mode="MouseObject" zoom="20" left-frame="1089661" y-origin="1122">
-        <Selection/>
-      </SelectionMemento>
-    </MementoCommand>
-  </UndoTransaction>
-  <UndoTransaction tv-sec="1774762436" tv-usec="299980" name="duplicate region">
-    <StatefulDiffCommand obj-id="4848" type-name="ARDOUR::AudioPlaylist">
-      <Changes>
-        <Regions>
-          <Add id="49994"/>
-        </Regions>
-      </Changes>
-    </StatefulDiffCommand>
-    <MementoCommand obj-id="49" type-name="SelectionMemento">
-      <SelectionMemento mouse-mode="MouseObject" zoom="640" left-frame="340801" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="49656"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-      <SelectionMemento mouse-mode="MouseObject" zoom="640" left-frame="340801" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="49994"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-    </MementoCommand>
-  </UndoTransaction>
-  <UndoTransaction tv-sec="1774762436" tv-usec="686676" name="duplicate region">
-    <StatefulDiffCommand obj-id="4848" type-name="ARDOUR::AudioPlaylist">
-      <Changes>
-        <Regions>
-          <Add id="50132"/>
-        </Regions>
-      </Changes>
-    </StatefulDiffCommand>
-    <MementoCommand obj-id="49" type-name="SelectionMemento">
-      <SelectionMemento mouse-mode="MouseObject" zoom="640" left-frame="340801" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="49994"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-      <SelectionMemento mouse-mode="MouseObject" zoom="640" left-frame="340801" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="50132"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-    </MementoCommand>
-  </UndoTransaction>
-  <UndoTransaction tv-sec="1774762437" tv-usec="114422" name="duplicate region">
-    <StatefulDiffCommand obj-id="4848" type-name="ARDOUR::AudioPlaylist">
-      <Changes>
-        <Regions>
-          <Add id="50272"/>
-        </Regions>
-      </Changes>
-    </StatefulDiffCommand>
-    <MementoCommand obj-id="49" type-name="SelectionMemento">
-      <SelectionMemento mouse-mode="MouseObject" zoom="640" left-frame="340801" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="50132"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-      <SelectionMemento mouse-mode="MouseObject" zoom="640" left-frame="340801" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="50272"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-    </MementoCommand>
-  </UndoTransaction>
-  <UndoTransaction tv-sec="1774762437" tv-usec="456723" name="duplicate region">
-    <StatefulDiffCommand obj-id="4848" type-name="ARDOUR::AudioPlaylist">
-      <Changes>
-        <Regions>
-          <Add id="50414"/>
-        </Regions>
-      </Changes>
-    </StatefulDiffCommand>
-    <MementoCommand obj-id="49" type-name="SelectionMemento">
-      <SelectionMemento mouse-mode="MouseObject" zoom="640" left-frame="340801" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="50272"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-      <SelectionMemento mouse-mode="MouseObject" zoom="640" left-frame="340801" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="50414"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-    </MementoCommand>
-  </UndoTransaction>
-  <UndoTransaction tv-sec="1774762437" tv-usec="829083" name="duplicate region">
-    <StatefulDiffCommand obj-id="4848" type-name="ARDOUR::AudioPlaylist">
-      <Changes>
-        <Regions>
-          <Add id="50558"/>
-        </Regions>
-      </Changes>
-    </StatefulDiffCommand>
-    <MementoCommand obj-id="49" type-name="SelectionMemento">
-      <SelectionMemento mouse-mode="MouseObject" zoom="640" left-frame="340801" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="50414"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-      <SelectionMemento mouse-mode="MouseObject" zoom="640" left-frame="340801" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="50558"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-    </MementoCommand>
-  </UndoTransaction>
-  <UndoTransaction tv-sec="1774762438" tv-usec="191817" name="duplicate region">
-    <StatefulDiffCommand obj-id="4848" type-name="ARDOUR::AudioPlaylist">
-      <Changes>
-        <Regions>
-          <Add id="50704"/>
-        </Regions>
-      </Changes>
-    </StatefulDiffCommand>
-    <MementoCommand obj-id="49" type-name="SelectionMemento">
-      <SelectionMemento mouse-mode="MouseObject" zoom="640" left-frame="340801" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="50558"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-      <SelectionMemento mouse-mode="MouseObject" zoom="640" left-frame="340801" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="50704"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-    </MementoCommand>
-  </UndoTransaction>
-  <UndoTransaction tv-sec="1774762438" tv-usec="634614" name="duplicate region">
-    <StatefulDiffCommand obj-id="4848" type-name="ARDOUR::AudioPlaylist">
-      <Changes>
-        <Regions>
-          <Add id="50852"/>
-        </Regions>
-      </Changes>
-    </StatefulDiffCommand>
-    <MementoCommand obj-id="49" type-name="SelectionMemento">
-      <SelectionMemento mouse-mode="MouseObject" zoom="640" left-frame="340801" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="50704"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-      <SelectionMemento mouse-mode="MouseObject" zoom="640" left-frame="340801" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="50852"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-    </MementoCommand>
-  </UndoTransaction>
-  <UndoTransaction tv-sec="1774762463" tv-usec="370501" name="Region end trim">
-    <StatefulDiffCommand obj-id="49728" type-name="ARDOUR::AudioRegion">
-      <Changes>
-        <length from="a2096705736@a7068271296" to="a2356090432@a7068271296"/>
-      </Changes>
-    </StatefulDiffCommand>
-    <MementoCommand obj-id="49" type-name="SelectionMemento">
-      <SelectionMemento mouse-mode="MouseObject" zoom="640" left-frame="806085" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="49728"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-      <SelectionMemento mouse-mode="MouseObject" zoom="640" left-frame="806085" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="49728"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-    </MementoCommand>
-  </UndoTransaction>
-  <UndoTransaction tv-sec="1774762481" tv-usec="246859" name="region drag">
-    <StatefulDiffCommand obj-id="50852" type-name="ARDOUR::AudioRegion">
-      <Changes>
-        <length from="a294511304@a6773759992" to="a294511304@a11485940856"/>
-      </Changes>
-    </StatefulDiffCommand>
-    <StatefulDiffCommand obj-id="50704" type-name="ARDOUR::AudioRegion">
-      <Changes>
-        <length from="a294511304@a6479248688" to="a294511304@a11191429552"/>
-      </Changes>
-    </StatefulDiffCommand>
-    <StatefulDiffCommand obj-id="50558" type-name="ARDOUR::AudioRegion">
-      <Changes>
-        <length from="a294511304@a6184737384" to="a294511304@a10896918248"/>
-      </Changes>
-    </StatefulDiffCommand>
-    <StatefulDiffCommand obj-id="50414" type-name="ARDOUR::AudioRegion">
-      <Changes>
-        <length from="a294511304@a5890226080" to="a294511304@a10602406944"/>
-      </Changes>
-    </StatefulDiffCommand>
-    <StatefulDiffCommand obj-id="50272" type-name="ARDOUR::AudioRegion">
-      <Changes>
-        <length from="a294511304@a5595714776" to="a294511304@a10307895640"/>
-      </Changes>
-    </StatefulDiffCommand>
-    <StatefulDiffCommand obj-id="50132" type-name="ARDOUR::AudioRegion">
-      <Changes>
-        <length from="a294511304@a5301203472" to="a294511304@a10013384336"/>
-      </Changes>
-    </StatefulDiffCommand>
-    <StatefulDiffCommand obj-id="49994" type-name="ARDOUR::AudioRegion">
-      <Changes>
-        <length from="a294511304@a5006692168" to="a294511304@a9718873032"/>
-      </Changes>
-    </StatefulDiffCommand>
-    <StatefulDiffCommand obj-id="49728" type-name="ARDOUR::AudioRegion">
-      <Changes>
-        <length from="a2356090432@a7068271296" to="a2356090432@a11780452160"/>
-      </Changes>
-    </StatefulDiffCommand>
-    <StatefulDiffCommand obj-id="49656" type-name="ARDOUR::AudioRegion">
-      <Changes>
-        <length from="a294511304@a4712180864" to="a294511304@a9424361728"/>
-      </Changes>
-    </StatefulDiffCommand>
-    <MementoCommand obj-id="49" type-name="SelectionMemento">
-      <SelectionMemento mouse-mode="MouseObject" zoom="2560" left-frame="0" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="50852"/>
-            <Region id="50704"/>
-            <Region id="50558"/>
-            <Region id="50414"/>
-            <Region id="50272"/>
-            <Region id="50132"/>
-            <Region id="49994"/>
-            <Region id="49728"/>
-            <Region id="49656"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-      <SelectionMemento mouse-mode="MouseObject" zoom="2560" left-frame="0" y-origin="1122">
-        <Selection>
-          <Regions>
-            <Region id="50852"/>
-            <Region id="50704"/>
-            <Region id="50558"/>
-            <Region id="50414"/>
-            <Region id="50272"/>
-            <Region id="50132"/>
-            <Region id="49994"/>
-            <Region id="49728"/>
-            <Region id="49656"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-    </MementoCommand>
-  </UndoTransaction>
-  <UndoTransaction tv-sec="1774762516" tv-usec="288759" name="region drag">
-    <StatefulDiffCommand obj-id="49656" type-name="ARDOUR::AudioRegion">
-      <Changes>
-        <length from="a294511304@a9424361728" to="a294511304@a9405954772"/>
-      </Changes>
-    </StatefulDiffCommand>
-    <MementoCommand obj-id="49" type-name="SelectionMemento">
-      <SelectionMemento mouse-mode="MouseObject" zoom="80" left-frame="1441439" y-origin="1046">
-        <Selection>
-          <Regions>
-            <Region id="49656"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-      <SelectionMemento mouse-mode="MouseObject" zoom="80" left-frame="1441439" y-origin="1046">
-        <Selection>
-          <Regions>
-            <Region id="49656"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-    </MementoCommand>
-  </UndoTransaction>
-  <UndoTransaction tv-sec="1774762521" tv-usec="441074" name="region drag">
-    <StatefulDiffCommand obj-id="49656" type-name="ARDOUR::AudioRegion">
-      <Changes>
-        <length from="a294511304@a9405954772" to="a294511304@a9415158250"/>
-      </Changes>
-    </StatefulDiffCommand>
-    <MementoCommand obj-id="49" type-name="SelectionMemento">
-      <SelectionMemento mouse-mode="MouseObject" zoom="40" left-frame="1466799" y-origin="1046">
-        <Selection>
-          <Regions>
-            <Region id="49656"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-      <SelectionMemento mouse-mode="MouseObject" zoom="40" left-frame="1466799" y-origin="1046">
-        <Selection>
-          <Regions>
-            <Region id="49656"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-    </MementoCommand>
-  </UndoTransaction>
-  <UndoTransaction tv-sec="1774762538" tv-usec="91930" name="region drag">
-    <StatefulDiffCommand obj-id="50852" type-name="ARDOUR::AudioRegion">
-      <Changes/>
-    </StatefulDiffCommand>
-    <StatefulDiffCommand obj-id="50704" type-name="ARDOUR::AudioRegion">
-      <Changes/>
-    </StatefulDiffCommand>
-    <StatefulDiffCommand obj-id="50558" type-name="ARDOUR::AudioRegion">
-      <Changes/>
-    </StatefulDiffCommand>
-    <StatefulDiffCommand obj-id="50414" type-name="ARDOUR::AudioRegion">
-      <Changes/>
-    </StatefulDiffCommand>
-    <StatefulDiffCommand obj-id="50272" type-name="ARDOUR::AudioRegion">
-      <Changes/>
-    </StatefulDiffCommand>
-    <StatefulDiffCommand obj-id="50132" type-name="ARDOUR::AudioRegion">
-      <Changes/>
-    </StatefulDiffCommand>
-    <StatefulDiffCommand obj-id="49994" type-name="ARDOUR::AudioRegion">
-      <Changes/>
-    </StatefulDiffCommand>
-    <MementoCommand obj-id="49" type-name="SelectionMemento">
-      <SelectionMemento mouse-mode="MouseObject" zoom="80" left-frame="1490359" y-origin="1046">
-        <Selection>
-          <Regions>
-            <Region id="50852"/>
-            <Region id="50704"/>
-            <Region id="50558"/>
-            <Region id="50414"/>
-            <Region id="50272"/>
-            <Region id="50132"/>
-            <Region id="49994"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-      <SelectionMemento mouse-mode="MouseObject" zoom="80" left-frame="1490359" y-origin="1046">
-        <Selection>
-          <Regions>
-            <Region id="50852"/>
-            <Region id="50704"/>
-            <Region id="50558"/>
-            <Region id="50414"/>
-            <Region id="50272"/>
-            <Region id="50132"/>
-            <Region id="49994"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-    </MementoCommand>
-  </UndoTransaction>
-  <UndoTransaction tv-sec="1774762542" tv-usec="163787" name="region drag">
-    <StatefulDiffCommand obj-id="50852" type-name="ARDOUR::AudioRegion">
-      <Changes>
-        <length from="a294511304@a11485940856" to="a294511304@a11476737378"/>
-      </Changes>
-    </StatefulDiffCommand>
-    <StatefulDiffCommand obj-id="50704" type-name="ARDOUR::AudioRegion">
-      <Changes>
-        <length from="a294511304@a11191429552" to="a294511304@a11182226074"/>
-      </Changes>
-    </StatefulDiffCommand>
-    <StatefulDiffCommand obj-id="50558" type-name="ARDOUR::AudioRegion">
-      <Changes>
-        <length from="a294511304@a10896918248" to="a294511304@a10887714770"/>
-      </Changes>
-    </StatefulDiffCommand>
-    <StatefulDiffCommand obj-id="50414" type-name="ARDOUR::AudioRegion">
-      <Changes>
-        <length from="a294511304@a10602406944" to="a294511304@a10593203466"/>
-      </Changes>
-    </StatefulDiffCommand>
-    <StatefulDiffCommand obj-id="50272" type-name="ARDOUR::AudioRegion">
-      <Changes>
-        <length from="a294511304@a10307895640" to="a294511304@a10298692162"/>
-      </Changes>
-    </StatefulDiffCommand>
-    <StatefulDiffCommand obj-id="50132" type-name="ARDOUR::AudioRegion">
-      <Changes>
-        <length from="a294511304@a10013384336" to="a294511304@a10004180858"/>
-      </Changes>
-    </StatefulDiffCommand>
-    <StatefulDiffCommand obj-id="49994" type-name="ARDOUR::AudioRegion">
-      <Changes>
-        <length from="a294511304@a9718873032" to="a294511304@a9709669554"/>
-      </Changes>
-    </StatefulDiffCommand>
-    <MementoCommand obj-id="49" type-name="SelectionMemento">
-      <SelectionMemento mouse-mode="MouseObject" zoom="10" left-frame="1511429" y-origin="1046">
-        <Selection>
-          <Regions>
-            <Region id="50852"/>
-            <Region id="50704"/>
-            <Region id="50558"/>
-            <Region id="50414"/>
-            <Region id="50272"/>
-            <Region id="50132"/>
-            <Region id="49994"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-      <SelectionMemento mouse-mode="MouseObject" zoom="10" left-frame="1511429" y-origin="1046">
-        <Selection>
-          <Regions>
-            <Region id="50852"/>
-            <Region id="50704"/>
-            <Region id="50558"/>
-            <Region id="50414"/>
-            <Region id="50272"/>
-            <Region id="50132"/>
-            <Region id="49994"/>
-          </Regions>
-        </Selection>
-      </SelectionMemento>
-    </MementoCommand>
-  </UndoTransaction>
   <UndoTransaction tv-sec="1774762557" tv-usec="338730" name="region drag">
     <StatefulDiffCommand obj-id="49728" type-name="ARDOUR::AudioRegion">
       <Changes>
@@ -585,36 +74,36 @@
     <StatefulDiffCommand obj-id="4746" type-name="ARDOUR::AudioPlaylist">
       <Changes>
         <Regions>
-          <Add id="64153"/>
-          <Add id="64163"/>
-          <Add id="64173"/>
-          <Add id="64183"/>
-          <Add id="64193"/>
-          <Add id="64203"/>
-          <Add id="64213"/>
           <Add id="64223"/>
-          <Add id="64263"/>
           <Add id="64313"/>
+          <Add id="64213"/>
+          <Add id="64203"/>
+          <Add id="64193"/>
+          <Add id="64183"/>
+          <Add id="64263"/>
+          <Add id="64173"/>
+          <Add id="64163"/>
+          <Add id="64153"/>
         </Regions>
       </Changes>
     </StatefulDiffCommand>
     <StatefulDiffCommand obj-id="4797" type-name="ARDOUR::AudioPlaylist">
       <Changes>
         <Regions>
-          <Add id="64233"/>
-          <Add id="64243"/>
           <Add id="64253"/>
-          <Add id="64273"/>
-          <Add id="64283"/>
-          <Add id="64293"/>
           <Add id="64303"/>
-          <Add id="64323"/>
+          <Add id="64293"/>
           <Add id="64333"/>
-          <Add id="64343"/>
           <Add id="64353"/>
-          <Add id="64363"/>
           <Add id="64373"/>
+          <Add id="64363"/>
           <Add id="64383"/>
+          <Add id="64243"/>
+          <Add id="64283"/>
+          <Add id="64233"/>
+          <Add id="64273"/>
+          <Add id="64323"/>
+          <Add id="64343"/>
         </Regions>
       </Changes>
     </StatefulDiffCommand>
@@ -678,6 +167,1412 @@
             <Region id="64383"/>
           </Regions>
         </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1798348109" tv-usec="216271" name="region copy">
+    <StatefulDiffCommand obj-id="4797" type-name="ARDOUR::AudioPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="71821"/>
+          <Add id="71831"/>
+          <Add id="71861"/>
+          <Add id="71871"/>
+          <Add id="71881"/>
+          <Add id="71891"/>
+          <Add id="71901"/>
+          <Add id="71911"/>
+          <Add id="71921"/>
+          <Add id="71931"/>
+          <Add id="71941"/>
+          <Add id="71951"/>
+          <Add id="71961"/>
+          <Add id="71971"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="4746" type-name="ARDOUR::AudioPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="71741"/>
+          <Add id="71751"/>
+          <Add id="71761"/>
+          <Add id="71771"/>
+          <Add id="71781"/>
+          <Add id="71791"/>
+          <Add id="71801"/>
+          <Add id="71811"/>
+          <Add id="71841"/>
+          <Add id="71851"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="798" left-frame="2129790" y-origin="1146">
+        <Selection>
+          <Regions>
+            <Region id="64153"/>
+            <Region id="64163"/>
+            <Region id="64173"/>
+            <Region id="64263"/>
+            <Region id="64183"/>
+            <Region id="64193"/>
+            <Region id="64203"/>
+            <Region id="64213"/>
+            <Region id="64313"/>
+            <Region id="64223"/>
+            <Region id="64343"/>
+            <Region id="64323"/>
+            <Region id="64273"/>
+            <Region id="64233"/>
+            <Region id="64283"/>
+            <Region id="64243"/>
+            <Region id="64383"/>
+            <Region id="64363"/>
+            <Region id="64373"/>
+            <Region id="64353"/>
+            <Region id="64333"/>
+            <Region id="64293"/>
+            <Region id="64303"/>
+            <Region id="64253"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="798" left-frame="2129790" y-origin="1146">
+        <Selection>
+          <Regions>
+            <Region id="71741"/>
+            <Region id="71751"/>
+            <Region id="71761"/>
+            <Region id="71771"/>
+            <Region id="71781"/>
+            <Region id="71791"/>
+            <Region id="71801"/>
+            <Region id="71811"/>
+            <Region id="71841"/>
+            <Region id="71851"/>
+            <Region id="71821"/>
+            <Region id="71831"/>
+            <Region id="71861"/>
+            <Region id="71871"/>
+            <Region id="71881"/>
+            <Region id="71891"/>
+            <Region id="71901"/>
+            <Region id="71911"/>
+            <Region id="71921"/>
+            <Region id="71931"/>
+            <Region id="71941"/>
+            <Region id="71951"/>
+            <Region id="71961"/>
+            <Region id="71971"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1798348145" tv-usec="842991" name="region copy">
+    <StatefulDiffCommand obj-id="4797" type-name="ARDOUR::AudioPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="72645"/>
+          <Add id="72595"/>
+          <Add id="72625"/>
+          <Add id="72585"/>
+          <Add id="72555"/>
+          <Add id="72615"/>
+          <Add id="72575"/>
+          <Add id="72605"/>
+          <Add id="72565"/>
+          <Add id="72635"/>
+          <Add id="72655"/>
+          <Add id="72685"/>
+          <Add id="72835"/>
+          <Add id="72845"/>
+          <Add id="72855"/>
+          <Add id="72665"/>
+          <Add id="72675"/>
+          <Add id="72935"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="4848" type-name="ARDOUR::AudioPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="72695"/>
+          <Add id="72705"/>
+          <Add id="72715"/>
+          <Add id="72755"/>
+          <Add id="72765"/>
+          <Add id="72775"/>
+          <Add id="72785"/>
+          <Add id="72795"/>
+          <Add id="72725"/>
+          <Add id="72735"/>
+          <Add id="72745"/>
+          <Add id="72805"/>
+          <Add id="72815"/>
+          <Add id="72825"/>
+          <Add id="72865"/>
+          <Add id="72875"/>
+          <Add id="72885"/>
+          <Add id="72895"/>
+          <Add id="72905"/>
+          <Add id="72915"/>
+          <Add id="72925"/>
+          <Add id="72945"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="1596" left-frame="0" y-origin="1146">
+        <Selection>
+          <Regions>
+            <Region id="10749"/>
+            <Region id="10740"/>
+            <Region id="10607"/>
+            <Region id="10570"/>
+            <Region id="10435"/>
+            <Region id="10398"/>
+            <Region id="10361"/>
+            <Region id="10238"/>
+            <Region id="10207"/>
+            <Region id="9924"/>
+            <Region id="9801"/>
+            <Region id="9770"/>
+            <Region id="9508"/>
+            <Region id="9477"/>
+            <Region id="9368"/>
+            <Region id="9337"/>
+            <Region id="9300"/>
+            <Region id="9263"/>
+            <Region id="12283"/>
+            <Region id="12021"/>
+            <Region id="11984"/>
+            <Region id="11941"/>
+            <Region id="11815"/>
+            <Region id="11778"/>
+            <Region id="11741"/>
+            <Region id="11698"/>
+            <Region id="11585"/>
+            <Region id="11548"/>
+            <Region id="11511"/>
+            <Region id="11474"/>
+            <Region id="11401"/>
+            <Region id="11364"/>
+            <Region id="11327"/>
+            <Region id="11290"/>
+            <Region id="11253"/>
+            <Region id="10989"/>
+            <Region id="10919"/>
+            <Region id="10882"/>
+            <Region id="10845"/>
+            <Region id="12292"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="1596" left-frame="2766666" y-origin="1146">
+        <Selection>
+          <Regions>
+            <Region id="72555"/>
+            <Region id="72565"/>
+            <Region id="72575"/>
+            <Region id="72585"/>
+            <Region id="72595"/>
+            <Region id="72605"/>
+            <Region id="72615"/>
+            <Region id="72625"/>
+            <Region id="72635"/>
+            <Region id="72645"/>
+            <Region id="72655"/>
+            <Region id="72665"/>
+            <Region id="72675"/>
+            <Region id="72685"/>
+            <Region id="72835"/>
+            <Region id="72845"/>
+            <Region id="72855"/>
+            <Region id="72935"/>
+            <Region id="72695"/>
+            <Region id="72705"/>
+            <Region id="72715"/>
+            <Region id="72725"/>
+            <Region id="72735"/>
+            <Region id="72745"/>
+            <Region id="72755"/>
+            <Region id="72765"/>
+            <Region id="72775"/>
+            <Region id="72785"/>
+            <Region id="72795"/>
+            <Region id="72805"/>
+            <Region id="72815"/>
+            <Region id="72825"/>
+            <Region id="72865"/>
+            <Region id="72875"/>
+            <Region id="72885"/>
+            <Region id="72895"/>
+            <Region id="72905"/>
+            <Region id="72915"/>
+            <Region id="72925"/>
+            <Region id="72945"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1798348164" tv-usec="49569" name="region drag">
+    <StatefulDiffCommand obj-id="72555" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a1279296000@a26947784316" to="a1279296000@a28273085184"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72565" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a128844800@a26800528664" to="a128844800@a28125829532"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72575" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a294515200@a26469203447" to="a294515200@a27794504315"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72585" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a147251200@a25898587796" to="a147251200@a27223888664"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72595" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a55225600@a25843366926" to="a55225600@a27168667794"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72605" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a239289600@a25604076492" to="a239289600@a26929377360"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72615" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a101235200@a25456820840" to="a101235200@a26782121708"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72625" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a128851200@a25327972144" to="a128851200@a26653273012"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72635" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a36806400@a25254344318" to="a36806400@a26579645186"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72645" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a73632000@a25180716492" to="a73632000@a26506017360"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72655" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a55219200@a25107088666" to="a55219200@a26432389534"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72665" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a73625600@a25033460840" to="a73625600@a26358761708"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72675" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a423360000@a24591693884" to="a423360000@a25916994752"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72835" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a36812800@a26726900838" to="a36812800@a28052201706"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72845" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a147257600@a25990622578" to="a147257600@a27315923446"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72855" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a55219200@a25548855622" to="a55219200@a26874156490"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72935" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a404953600@a26064250404" to="a404953600@a27389551272"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72685" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a1012377600@a23560904320" to="a1012377600@a24886205188"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72695" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a303718400@a26644069534" to="a303718400@a27969370402"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72705" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a58675200@a26576193882" to="a58675200@a27901494750"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72715" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a211680000@a26349558230" to="a211680000@a27674859098"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72725" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a276102400@a26009029535" to="a276102400@a27334330403"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72735" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a92032000@a25907791274" to="a92032000@a27233092142"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72745" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a230086400@a25613279970" to="a230086400@a26938580838"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72755" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a184070400@a25410803448" to="a184070400@a26736104316"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72765" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a138054400@a25116292144" to="a138054400@a26441593012"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72775" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a82835200@a24969036492" to="a82835200@a26294337360"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72785" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a73632000@a24812577362" to="a73632000@a26137878230"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72795" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a55219200@a24738949536" to="a55219200@a26064250404"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72805" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a708665600@a23993467798" to="a708665600@a25318768666"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72815" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a230086400@a23698956494" to="a230086400@a25024257362"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72825" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a27609600@a23643735624" to="a27609600@a24969036492"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72865" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a82828800@a26938580838" to="a82828800@a28263881706"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72875" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a59129600@a26275930404" to="a59129600@a27601231272"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72885" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a55225600@a25834163448" to="a55225600@a27159464316"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72895" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a147251200@a25245140840" to="a147251200@a26570441708"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72905" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a55225600@a25024257362" to="a55225600@a26349558230"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72915" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a73625600@a24877001710" to="a73625600@a26202302578"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72925" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a42636800@a23919839972" to="a42636800@a25245140840"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72945" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a73638400@a27012208664" to="a73638400@a28337509532"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="1596" left-frame="2766666" y-origin="1146">
+        <Selection>
+          <Regions>
+            <Region id="72555"/>
+            <Region id="72565"/>
+            <Region id="72575"/>
+            <Region id="72585"/>
+            <Region id="72595"/>
+            <Region id="72605"/>
+            <Region id="72615"/>
+            <Region id="72625"/>
+            <Region id="72635"/>
+            <Region id="72645"/>
+            <Region id="72655"/>
+            <Region id="72665"/>
+            <Region id="72675"/>
+            <Region id="72685"/>
+            <Region id="72835"/>
+            <Region id="72845"/>
+            <Region id="72855"/>
+            <Region id="72935"/>
+            <Region id="72695"/>
+            <Region id="72705"/>
+            <Region id="72715"/>
+            <Region id="72725"/>
+            <Region id="72735"/>
+            <Region id="72745"/>
+            <Region id="72755"/>
+            <Region id="72765"/>
+            <Region id="72775"/>
+            <Region id="72785"/>
+            <Region id="72795"/>
+            <Region id="72805"/>
+            <Region id="72815"/>
+            <Region id="72825"/>
+            <Region id="72865"/>
+            <Region id="72875"/>
+            <Region id="72885"/>
+            <Region id="72895"/>
+            <Region id="72905"/>
+            <Region id="72915"/>
+            <Region id="72925"/>
+            <Region id="72945"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="1596" left-frame="2766666" y-origin="1146">
+        <Selection>
+          <Regions>
+            <Region id="72555"/>
+            <Region id="72565"/>
+            <Region id="72575"/>
+            <Region id="72585"/>
+            <Region id="72595"/>
+            <Region id="72605"/>
+            <Region id="72615"/>
+            <Region id="72625"/>
+            <Region id="72635"/>
+            <Region id="72645"/>
+            <Region id="72655"/>
+            <Region id="72665"/>
+            <Region id="72675"/>
+            <Region id="72685"/>
+            <Region id="72835"/>
+            <Region id="72845"/>
+            <Region id="72855"/>
+            <Region id="72935"/>
+            <Region id="72695"/>
+            <Region id="72705"/>
+            <Region id="72715"/>
+            <Region id="72725"/>
+            <Region id="72735"/>
+            <Region id="72745"/>
+            <Region id="72755"/>
+            <Region id="72765"/>
+            <Region id="72775"/>
+            <Region id="72785"/>
+            <Region id="72795"/>
+            <Region id="72805"/>
+            <Region id="72815"/>
+            <Region id="72825"/>
+            <Region id="72865"/>
+            <Region id="72875"/>
+            <Region id="72885"/>
+            <Region id="72895"/>
+            <Region id="72905"/>
+            <Region id="72915"/>
+            <Region id="72925"/>
+            <Region id="72945"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1798348170" tv-usec="79492" name="region drag">
+    <StatefulDiffCommand obj-id="72555" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a1279296000@a28273085184" to="a1279296000@a28125829532"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72565" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a128844800@a28125829532" to="a128844800@a27978573880"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72575" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a294515200@a27794504315" to="a294515200@a27647248663"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72585" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a147251200@a27223888664" to="a147251200@a27076633012"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72595" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a55225600@a27168667794" to="a55225600@a27021412142"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72605" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a239289600@a26929377360" to="a239289600@a26782121708"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72615" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a101235200@a26782121708" to="a101235200@a26634866056"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72625" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a128851200@a26653273012" to="a128851200@a26506017360"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72635" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a36806400@a26579645186" to="a36806400@a26432389534"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72645" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a73632000@a26506017360" to="a73632000@a26358761708"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72655" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a55219200@a26432389534" to="a55219200@a26285133882"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72665" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a73625600@a26358761708" to="a73625600@a26211506056"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72675" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a423360000@a25916994752" to="a423360000@a25769739100"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72835" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a36812800@a28052201706" to="a36812800@a27904946054"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72845" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a147257600@a27315923446" to="a147257600@a27168667794"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72855" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a55219200@a26874156490" to="a55219200@a26726900838"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72935" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a404953600@a27389551272" to="a404953600@a27242295620"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72685" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a1012377600@a24886205188" to="a1012377600@a24738949536"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72695" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a303718400@a27969370402" to="a303718400@a27822114750"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72705" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a58675200@a27901494750" to="a58675200@a27754239098"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72715" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a211680000@a27674859098" to="a211680000@a27527603446"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72725" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a276102400@a27334330403" to="a276102400@a27187074751"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72735" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a92032000@a27233092142" to="a92032000@a27085836490"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72745" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a230086400@a26938580838" to="a230086400@a26791325186"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72755" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a184070400@a26736104316" to="a184070400@a26588848664"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72765" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a138054400@a26441593012" to="a138054400@a26294337360"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72775" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a82835200@a26294337360" to="a82835200@a26147081708"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72785" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a73632000@a26137878230" to="a73632000@a25990622578"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72795" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a55219200@a26064250404" to="a55219200@a25916994752"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72805" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a708665600@a25318768666" to="a708665600@a25171513014"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72815" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a230086400@a25024257362" to="a230086400@a24877001710"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72825" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a27609600@a24969036492" to="a27609600@a24821780840"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72865" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a82828800@a28263881706" to="a82828800@a28116626054"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72875" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a59129600@a27601231272" to="a59129600@a27453975620"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72885" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a55225600@a27159464316" to="a55225600@a27012208664"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72895" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a147251200@a26570441708" to="a147251200@a26423186056"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72905" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a55225600@a26349558230" to="a55225600@a26202302578"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72915" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a73625600@a26202302578" to="a73625600@a26055046926"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72925" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a42636800@a25245140840" to="a42636800@a25097885188"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="72945" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a73638400@a28337509532" to="a73638400@a28190253880"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="1596" left-frame="2766666" y-origin="1146">
+        <Selection>
+          <Regions>
+            <Region id="72555"/>
+            <Region id="72565"/>
+            <Region id="72575"/>
+            <Region id="72585"/>
+            <Region id="72595"/>
+            <Region id="72605"/>
+            <Region id="72615"/>
+            <Region id="72625"/>
+            <Region id="72635"/>
+            <Region id="72645"/>
+            <Region id="72655"/>
+            <Region id="72665"/>
+            <Region id="72675"/>
+            <Region id="72685"/>
+            <Region id="72835"/>
+            <Region id="72845"/>
+            <Region id="72855"/>
+            <Region id="72935"/>
+            <Region id="72695"/>
+            <Region id="72705"/>
+            <Region id="72715"/>
+            <Region id="72725"/>
+            <Region id="72735"/>
+            <Region id="72745"/>
+            <Region id="72755"/>
+            <Region id="72765"/>
+            <Region id="72775"/>
+            <Region id="72785"/>
+            <Region id="72795"/>
+            <Region id="72805"/>
+            <Region id="72815"/>
+            <Region id="72825"/>
+            <Region id="72865"/>
+            <Region id="72875"/>
+            <Region id="72885"/>
+            <Region id="72895"/>
+            <Region id="72905"/>
+            <Region id="72915"/>
+            <Region id="72925"/>
+            <Region id="72945"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="1596" left-frame="2766666" y-origin="1146">
+        <Selection>
+          <Regions>
+            <Region id="72555"/>
+            <Region id="72565"/>
+            <Region id="72575"/>
+            <Region id="72585"/>
+            <Region id="72595"/>
+            <Region id="72605"/>
+            <Region id="72615"/>
+            <Region id="72625"/>
+            <Region id="72635"/>
+            <Region id="72645"/>
+            <Region id="72655"/>
+            <Region id="72665"/>
+            <Region id="72675"/>
+            <Region id="72685"/>
+            <Region id="72835"/>
+            <Region id="72845"/>
+            <Region id="72855"/>
+            <Region id="72935"/>
+            <Region id="72695"/>
+            <Region id="72705"/>
+            <Region id="72715"/>
+            <Region id="72725"/>
+            <Region id="72735"/>
+            <Region id="72745"/>
+            <Region id="72755"/>
+            <Region id="72765"/>
+            <Region id="72775"/>
+            <Region id="72785"/>
+            <Region id="72795"/>
+            <Region id="72805"/>
+            <Region id="72815"/>
+            <Region id="72825"/>
+            <Region id="72865"/>
+            <Region id="72875"/>
+            <Region id="72885"/>
+            <Region id="72895"/>
+            <Region id="72905"/>
+            <Region id="72915"/>
+            <Region id="72925"/>
+            <Region id="72945"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1798348209" tv-usec="580965" name="region copy">
+    <StatefulDiffCommand obj-id="4797" type-name="ARDOUR::AudioPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="73890"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="4848" type-name="ARDOUR::AudioPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="73900"/>
+          <Add id="73910"/>
+          <Add id="73920"/>
+          <Add id="73930"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="1596" left-frame="2766666" y-origin="1146">
+        <Selection>
+          <Regions>
+            <Region id="72685"/>
+            <Region id="72925"/>
+            <Region id="72825"/>
+            <Region id="72815"/>
+            <Region id="72805"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="1596" left-frame="2766666" y-origin="1146">
+        <Selection>
+          <Regions>
+            <Region id="73890"/>
+            <Region id="73900"/>
+            <Region id="73910"/>
+            <Region id="73920"/>
+            <Region id="73930"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1798348241" tv-usec="605395" name="split">
+    <StatefulDiffCommand obj-id="558" type-name="ARDOUR::MidiPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="74532"/>
+          <Add id="74534"/>
+          <Remove id="585"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="1596" left-frame="2871204" y-origin="678">
+        <Selection>
+          <Regions>
+            <Region id="585"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="1596" left-frame="2871204" y-origin="678">
+        <Selection/>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1798348248" tv-usec="153106" name="mute region">
+    <StatefulDiffCommand obj-id="74534" type-name="ARDOUR::MidiRegion">
+      <Changes>
+        <muted from="0" to="1"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="1596" left-frame="2871204" y-origin="678">
+        <Selection>
+          <Regions>
+            <Region id="74534"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="1596" left-frame="2871204" y-origin="678">
+        <Selection>
+          <Regions>
+            <Region id="74534"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1798348298" tv-usec="919110" name="Region end trim">
+    <StatefulDiffCommand obj-id="72555" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a1279296000@a28125829532" to="a147255652@a28125829532"/>
+        <Envelope>
+          <from>
+            <AutomationList automation-id="envelope" id="74905" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+              <events>a0 1.0000011585869024
+a1279296000 1.0000002000000001
+a1279296000 1.0000002000000001
+</events>
+            </AutomationList>
+          </from>
+          <to>
+            <AutomationList automation-id="envelope" id="74904" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+              <events>a0 1.0000011585869024
+a147251200 1.0000011482503517
+</events>
+            </AutomationList>
+          </to>
+        </Envelope>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="798" left-frame="3662022" y-origin="1146">
+        <Selection>
+          <Regions>
+            <Region id="72555"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="798" left-frame="3662022" y-origin="1146">
+        <Selection>
+          <Regions>
+            <Region id="72555"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1798348309" tv-usec="392778" name="Region end trim">
+    <StatefulDiffCommand obj-id="73890" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a1012377600@a23560904320" to="a1178045216@a23560904320"/>
+        <Envelope>
+          <from>
+            <AutomationList automation-id="envelope" id="75271" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+              <events>a0 1
+a441772800 1.0000001000000001
+a1012377600 1.0000002133618215
+a1012377600 1.0000002133618215
+a1012377600 1.0000002133618215
+</events>
+            </AutomationList>
+          </from>
+          <to>
+            <AutomationList automation-id="envelope" id="75270" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+              <events>a0 1
+a441772800 1.0000001000000001
+a1012377600 1.0000002133618215
+a1012377600 1.0000002133618215
+a1178041600 1.0000002133618215
+</events>
+            </AutomationList>
+          </to>
+        </Envelope>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="798" left-frame="3662022" y-origin="1212">
+        <Selection>
+          <Regions>
+            <Region id="73890"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="798" left-frame="3662022" y-origin="1212">
+        <Selection>
+          <Regions>
+            <Region id="73890"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1798348364" tv-usec="428107" name="Region start trim">
+    <StatefulDiffCommand obj-id="72685" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <start from="a21241632000" to="a21536143304"/>
+        <length from="a1012377600@a24738949536" to="a717866296@a25033460840"/>
+        <Envelope>
+          <from>
+            <AutomationList automation-id="envelope" id="76007" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+              <events>a0 1
+a441772800 1.0000001000000001
+a1012377600 1.0000002133618215
+a1012377600 1.0000002133618215
+</events>
+            </AutomationList>
+          </from>
+          <to>
+            <AutomationList automation-id="envelope" id="76006" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+              <events>a0 1.0000001666666702
+a147257600 1.0000001000000001
+a717862400 1.0000002133618215
+a717862400 1.0000002133618215
+</events>
+            </AutomationList>
+          </to>
+        </Envelope>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="798" left-frame="3662022" y-origin="1212">
+        <Selection>
+          <Regions>
+            <Region id="72685"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="798" left-frame="3662022" y-origin="1212">
+        <Selection>
+          <Regions>
+            <Region id="72685"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1798348366" tv-usec="692642" name="region copy">
+    <StatefulDiffCommand obj-id="4797" type-name="ARDOUR::AudioPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="76010"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="798" left-frame="3662022" y-origin="1212">
+        <Selection>
+          <Regions>
+            <Region id="72685"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="798" left-frame="3662022" y-origin="1212">
+        <Selection>
+          <Regions>
+            <Region id="76010"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1798348369" tv-usec="850088" name="Region end trim">
+    <StatefulDiffCommand obj-id="76010" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a717866296@a24738949536" to="a294511304@a24738949536"/>
+        <Envelope>
+          <from>
+            <AutomationList automation-id="envelope" id="76754" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+              <events>a0 1.0000001666666702
+a147257600 1.0000001000000001
+a717862400 1.0000002133618215
+a717862400 1.0000002133618215
+a717862400 1.0000002133618215
+</events>
+            </AutomationList>
+          </from>
+          <to>
+            <AutomationList automation-id="envelope" id="76753" interpolation-style="Exponential" time-domain="AudioTime" state="Off">
+              <events>a0 1.0000001666666702
+a147257600 1.0000001000000001
+a294508800 1.0000002292543375
+</events>
+            </AutomationList>
+          </to>
+        </Envelope>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="798" left-frame="3662022" y-origin="1212">
+        <Selection>
+          <Regions>
+            <Region id="76010"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="798" left-frame="3662022" y-origin="1212">
+        <Selection>
+          <Regions>
+            <Region id="76010"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1798348416" tv-usec="462863" name="region copy">
+    <StatefulDiffCommand obj-id="4797" type-name="ARDOUR::AudioPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="76977"/>
+          <Add id="76967"/>
+          <Add id="76957"/>
+          <Add id="76947"/>
+          <Add id="76847"/>
+          <Add id="76907"/>
+          <Add id="76897"/>
+          <Add id="76887"/>
+          <Add id="76857"/>
+          <Add id="76837"/>
+          <Add id="76987"/>
+          <Add id="76937"/>
+          <Add id="76927"/>
+          <Add id="76917"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="4746" type-name="ARDOUR::AudioPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="76757"/>
+          <Add id="76777"/>
+          <Add id="76827"/>
+          <Add id="76817"/>
+          <Add id="76807"/>
+          <Add id="76797"/>
+          <Add id="76787"/>
+          <Add id="76767"/>
+          <Add id="76877"/>
+          <Add id="76867"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="3192" left-frame="0" y-origin="1212">
+        <Selection>
+          <Regions>
+            <Region id="7028"/>
+            <Region id="7019"/>
+            <Region id="6958"/>
+            <Region id="7540"/>
+            <Region id="6883"/>
+            <Region id="6846"/>
+            <Region id="6746"/>
+            <Region id="6680"/>
+            <Region id="7508"/>
+            <Region id="6671"/>
+            <Region id="8791"/>
+            <Region id="8782"/>
+            <Region id="8511"/>
+            <Region id="8370"/>
+            <Region id="8297"/>
+            <Region id="8260"/>
+            <Region id="8425"/>
+            <Region id="8223"/>
+            <Region id="8407"/>
+            <Region id="8120"/>
+            <Region id="8063"/>
+            <Region id="7972"/>
+            <Region id="7941"/>
+            <Region id="10749"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="3192" left-frame="1516200" y-origin="1212">
+        <Selection>
+          <Regions>
+            <Region id="76757"/>
+            <Region id="76767"/>
+            <Region id="76777"/>
+            <Region id="76787"/>
+            <Region id="76797"/>
+            <Region id="76807"/>
+            <Region id="76817"/>
+            <Region id="76827"/>
+            <Region id="76867"/>
+            <Region id="76877"/>
+            <Region id="76837"/>
+            <Region id="76847"/>
+            <Region id="76857"/>
+            <Region id="76887"/>
+            <Region id="76897"/>
+            <Region id="76907"/>
+            <Region id="76917"/>
+            <Region id="76927"/>
+            <Region id="76937"/>
+            <Region id="76947"/>
+            <Region id="76957"/>
+            <Region id="76967"/>
+            <Region id="76977"/>
+            <Region id="76987"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1798349673" tv-usec="488434" name="delete objects">
+    <StatefulDiffCommand obj-id="76010" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <layering-index from="92" to="91"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="76857" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <layering-index from="95" to="94"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="76917" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <layering-index from="99" to="98"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="76907" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <layering-index from="98" to="97"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="76937" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <layering-index from="101" to="100"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="76957" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <layering-index from="103" to="102"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="76977" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <layering-index from="105" to="104"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="76967" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <layering-index from="104" to="103"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="76987" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <layering-index from="106" to="105"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="76847" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <layering-index from="94" to="93"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="76897" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <layering-index from="97" to="96"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="76837" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <layering-index from="93" to="92"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="76887" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <layering-index from="96" to="95"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="76927" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <layering-index from="100" to="99"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="76947" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <layering-index from="102" to="101"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="4797" type-name="ARDOUR::AudioPlaylist">
+      <Changes>
+        <Regions>
+          <Remove id="73890"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="4848" type-name="ARDOUR::AudioPlaylist">
+      <Changes>
+        <Regions>
+          <Remove id="73900"/>
+          <Remove id="73910"/>
+          <Remove id="73920"/>
+          <Remove id="73930"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="885" left-frame="3330254" y-origin="1212">
+        <Selection>
+          <Regions>
+            <Region id="73890"/>
+            <Region id="73930"/>
+            <Region id="73920"/>
+            <Region id="73910"/>
+            <Region id="73900"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="885" left-frame="3330254" y-origin="1212">
+        <Selection/>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1798349761" tv-usec="578307" name="region copy">
+    <StatefulDiffCommand obj-id="4797" type-name="ARDOUR::AudioPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="82779"/>
+          <Add id="82759"/>
+          <Add id="82769"/>
+          <Add id="82789"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+    <StatefulDiffCommand obj-id="4746" type-name="ARDOUR::AudioPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="82729"/>
+          <Add id="82739"/>
+          <Add id="82749"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="3540" left-frame="373469" y-origin="1212">
+        <Selection>
+          <Regions>
+            <Region id="64213"/>
+            <Region id="64313"/>
+            <Region id="64223"/>
+            <Region id="64333"/>
+            <Region id="64293"/>
+            <Region id="64303"/>
+            <Region id="64253"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="3540" left-frame="373469" y-origin="1212">
+        <Selection>
+          <Regions>
+            <Region id="82729"/>
+            <Region id="82739"/>
+            <Region id="82749"/>
+            <Region id="82759"/>
+            <Region id="82769"/>
+            <Region id="82779"/>
+            <Region id="82789"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1798349768" tv-usec="203099" name="delete objects">
+    <StatefulDiffCommand obj-id="4797" type-name="ARDOUR::AudioPlaylist">
+      <Changes>
+        <Regions>
+          <Remove id="82789"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="884" left-frame="3029296" y-origin="1212">
+        <Selection>
+          <Regions>
+            <Region id="82789"/>
+          </Regions>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="884" left-frame="3029296" y-origin="1212">
+        <Selection/>
       </SelectionMemento>
     </MementoCommand>
   </UndoTransaction>
